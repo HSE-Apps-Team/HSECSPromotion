@@ -51,6 +51,6 @@ export const nextSteps = [
   },
   {
     title: 'Cybersecurity',
-    steps: ['10 Information Technology Fundamentals', '11 Networking and Cybersecurity Operations', '12 Cybersecurity Operations Capstone'],
+    steps: ['10 AP Cybersecurity', '11 AP Networking', '12 Cybersecurity Operations Capstone'],
   },
 ];
